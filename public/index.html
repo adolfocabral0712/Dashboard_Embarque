@@ -990,6 +990,200 @@ td.observacion{
   }
 
 }
+
+/* ============================================================
+   TEMA EMPRESARIAL CLARO
+   ============================================================ */
+:root{
+  --bg:#eef3f2;
+  --bg-2:#e5ecea;
+  --panel:#ffffff;
+  --panel-2:#f3f7f6;
+  --panel-3:#dcece9;
+  --border:#b9ceca;
+  --border-soft:#d7e3e0;
+  --text:#243432;
+  --muted:#627571;
+  --cyan:#1c8f88;
+  --cyan-2:#16736f;
+  --blue:#3e7180;
+  --orange:#b56b10;
+  --orange-soft:#fff0d8;
+  --green:#2f8158;
+  --green-soft:#e1f2e8;
+  --red:#b63842;
+  --shadow:0 10px 28px rgba(28,67,62,.10);
+}
+
+body{
+  color:var(--text);
+  background:
+    radial-gradient(circle at 12% 15%,rgba(63,143,133,.10),transparent 31%),
+    radial-gradient(circle at 88% 12%,rgba(76,132,151,.08),transparent 29%),
+    linear-gradient(135deg,#f4f7f6,#e8efed 55%,#eef4f2);
+  background-size:100% 100%;
+  animation:none;
+}
+
+body::before{display:none}
+h1{color:#174c4f}
+.subtitulo{color:#627571}
+
+.estado{
+  background:#ffffff;
+  border-color:#b9ceca;
+  color:#526964;
+}
+.estado.ok{background:#e1f2e8;border-color:#76b892;color:#276646}
+.estado.error{background:#f8d7da;border-color:#dfa0a5;color:#9b2730}
+
+.panel{
+  background:#ffffff;
+  border-color:#c7d8d5;
+  box-shadow:var(--shadow);
+}
+.panel-header{
+  background:linear-gradient(135deg,#174c4f,#216864);
+  border-bottom-color:#397a76;
+}
+.panel-header h2{color:#ffffff}
+.actualizacion{color:#e8f5f3}
+.tabla-contenedor{background:#ffffff}
+
+th{
+  background:#dcece9;
+  color:#244743;
+  border-color:#bfd2ce;
+}
+td{
+  background:#ffffff;
+  color:#243432;
+  border-color:#d7e3e0;
+}
+tbody tr:nth-child(even) td{background:#f3f7f6}
+tbody tr:hover td{background:#e4f1ee}
+td.empresa{color:#174c4f}
+.empresa-inicio td{border-top-color:#78a9a3}
+.total-empresa td{background:#dce8ea !important;color:#243f45}
+.total-general td{
+  background:linear-gradient(90deg,#16736f,#1c8f88) !important;
+  color:#ffffff;
+  border-color:#439992;
+}
+.barra{background:#d5e2df}
+.porcentaje{color:#16736f}
+.badge.ok{background:#e1f2e8;color:#276646;border-color:#a9d4ba}
+.badge.warn{background:#fff0d8;color:#91570c;border-color:#eac38b}
+.nota{background:#f3f7f6;color:#627571;border-top-color:#d7e3e0}
+
+::-webkit-scrollbar-track{background:#edf3f1}
+::-webkit-scrollbar-thumb{background:#9dbbb6;border-color:#edf3f1}
+::-webkit-scrollbar-thumb:hover{background:#729c96}
+
+.hora-fin-card{
+  background:linear-gradient(135deg,#ffffff,#edf5f3);
+  border-color:#b9ceca;
+}
+.hora-fin-label,.hora-fin-detalle{color:#627571}
+.hora-fin-valor{color:#a95e08}
+.btn-primer-remito{
+  border-color:#176b67;
+  background:linear-gradient(135deg,#174c4f,#1c827c);
+  box-shadow:0 6px 16px rgba(28,67,62,.16);
+}
+.btn-primer-remito:hover{background:linear-gradient(135deg,#1b5c5f,#23938c)}
+
+.modal-fondo{background:rgba(26,45,42,.55)}
+.modal-contenido{
+  background:#ffffff;
+  border-color:#b9ceca;
+  box-shadow:0 24px 60px rgba(28,54,50,.24);
+}
+.modal-encabezado{background:linear-gradient(135deg,#174c4f,#216864);border-bottom-color:#397a76}
+.dato-remito{border-bottom-color:#d7e3e0}
+.dato-remito .etiqueta{color:#627571}
+.dato-remito .valor{color:#243432}
+
+/* Despacho por hora: compacto, centrado y fácil de seguir. */
+.panel-horas .tabla-contenedor{padding:14px;overflow-x:auto}
+.tabla-horas{
+  width:max-content;
+  margin:0 auto;
+  table-layout:fixed;
+  border:1px solid #c7d8d5;
+  border-radius:10px;
+  overflow:hidden;
+}
+.tabla-horas th:first-child,
+.tabla-horas td:first-child{
+  width:90px;
+  min-width:90px;
+  max-width:90px;
+}
+.tabla-horas th:not(:first-child),
+.tabla-horas td:not(:first-child){width:110px;min-width:110px;max-width:110px}
+.tabla-horas th:first-child{background:#174c4f;color:#ffffff}
+.tabla-horas td:first-child{background:#e7efed;color:#244743}
+.tabla-horas th{background:#dcece9;color:#244743}
+.tabla-horas th.dia-actual{background:#9edbd2;color:#174c4f}
+.tabla-horas td.dia-actual{background:#edf9f7}
+.tabla-horas tbody tr:nth-child(even) td.dia-actual{background:#e3f4f1}
+.tabla-horas tr.separador-turno td{border-top:2px solid #8eaaa5}
+.tabla-horas .bajo{
+  background:#f8d7da !important;
+  color:#9b2730;
+  font-weight:900;
+}
+.tabla-horas .fila-resumen td{background:#dce8ea !important;color:#29464b}
+.tabla-horas .fila-total td{background:#16736f !important;color:#ffffff}
+
+.tabla-casambas th,
+.tabla-ubicacion-camiones th,
+.tabla-resumen-ubicaciones th,
+.tabla-lotes th,
+.tabla-promedios-pps th{background:#dcece9;color:#244743}
+.tabla-casambas td:first-child,
+.tabla-ubicacion-camiones td:first-child,
+.tabla-resumen-ubicaciones td:first-child,
+.tabla-lotes td:first-child,
+.tabla-promedios-pps td:first-child{color:#174c4f}
+.tabla-casambas td:nth-child(2),
+.tabla-ubicacion-camiones td:nth-child(3),
+.tabla-resumen-ubicaciones td:last-child,
+.tabla-promedios-pps td:nth-child(2),
+.enlace-ubicacion{color:#16736f}
+.estado-reporte-alerta{color:#a95e08}
+.estado-reporte-normal{color:#526964}
+
+.detalle-remate{border-color:#bfd2ce;background:#d7e3e0}
+.detalle-remate .etiqueta,.detalle-remate .valor{background:#f7faf9}
+.detalle-remate .etiqueta{color:#627571}
+.detalle-remate .valor{color:#243432}
+.remate-restan{background:#9edbc2;color:#174435}
+.filtro-empresa-lotes{background:#f3f7f6;border-color:#c7d8d5}
+.filtro-empresa-lotes label,
+.filtro-tipo-grafico label,
+.filtro-cantidad-lotes label{color:#3f5753}
+.filtro-empresa-lotes select,
+.filtro-tipo-grafico select,
+.filtro-cantidad-lotes select{
+  border-color:#88aaa4;
+  background:#ffffff;
+  color:#243432;
+}
+.tabla-lotes .fila-promedios th{background:#cfe3df;color:#16736f;border-bottom-color:#8dbab3}
+.tabla-lotes .fila-promedios th:first-child{color:#174c4f}
+.tabla-lotes .sin-dato{color:#8a9c98}
+.tabla-promedios-pps td:nth-child(3){color:#a95e08}
+.tabla-promedios-pps .fila-promedio-general td{background:#16736f !important;color:#ffffff}
+
+@media(max-width:700px){
+  .panel-horas .tabla-contenedor{padding:8px}
+  .tabla-horas th:first-child,
+  .tabla-horas td:first-child{width:72px;min-width:72px;max-width:72px}
+  .tabla-horas th:not(:first-child),
+  .tabla-horas td:not(:first-child){width:76px;min-width:76px;max-width:76px}
+}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
@@ -1736,17 +1930,22 @@ function renderTablaHoras(json){
 
   const tablaHoras = encabezado.closest("table");
   const anchoPrimeraColumna = window.innerWidth <= 700 ? 72 : 90;
-  const anchoMinimoFecha = window.innerWidth <= 700 ? 44 : 58;
-  const anchoMinimoTabla =
-    anchoPrimeraColumna + (dias.length * anchoMinimoFecha);
+  const anchoColumnaDia = window.innerWidth <= 700 ? 76 : 110;
+  const anchoTabla = anchoPrimeraColumna + (dias.length * anchoColumnaDia);
 
-  tablaHoras.style.minWidth =
-    Math.max(tablaHoras.parentElement.clientWidth, anchoMinimoTabla) + "px";
+  tablaHoras.style.width = anchoTabla + "px";
+  tablaHoras.style.minWidth = anchoTabla + "px";
+
+  const hoy = claveFecha(new Date());
 
   encabezado.innerHTML = `
     <tr>
       <th>HORA / DÍA</th>
-      ${dias.map(d => `<th>${esc(etiquetaFecha(d.fecha))}</th>`).join("")}
+      ${dias.map(d => `
+        <th class="${claveFecha(d.fecha) === hoy ? "dia-actual" : ""}">
+          ${esc(etiquetaFecha(d.fecha))}
+        </th>
+      `).join("")}
     </tr>
   `;
 
@@ -1754,12 +1953,14 @@ function renderTablaHoras(json){
 
   for(let hora=0; hora<24; hora++){
     filas += `
-      <tr>
+      <tr class="${hora > 0 && hora % 6 === 0 ? "separador-turno" : ""}">
         <td>${hora}</td>
         ${dias.map(d => {
           const valor = d.horas[hora];
-          const clase = valor > 0 && valor <= 5 ? "bajo" : "";
-          return `<td class="${clase}">${valor || ""}</td>`;
+          const clases = [];
+          if(valor > 0 && valor <= 5) clases.push("bajo");
+          if(claveFecha(d.fecha) === hoy) clases.push("dia-actual");
+          return `<td class="${clases.join(" ")}">${valor || ""}</td>`;
         }).join("")}
       </tr>
     `;
@@ -1778,7 +1979,7 @@ function renderTablaHoras(json){
   filas += `
     <tr class="fila-resumen">
       <td>PROMEDIO</td>
-      ${promedios.map(v => `<td>${nf0.format(Math.round(v))}</td>`).join("")}
+      ${promedios.map((v,i) => `<td class="${claveFecha(dias[i].fecha) === hoy ? "dia-actual" : ""}">${nf0.format(Math.round(v))}</td>`).join("")}
     </tr>
 
     <tr class="fila-total">
