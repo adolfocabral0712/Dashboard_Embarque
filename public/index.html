@@ -1050,6 +1050,21 @@ h1{color:#174c4f}
 .actualizacion{color:#e8f5f3}
 .tabla-contenedor{background:#ffffff}
 
+/* Tabla principal: todos los encabezados y contenidos centrados. */
+.panel:not(.panel-horas):not(.panel-lotes):not(.panel-grafico-lotes):not(.panel-promedios-pps)
+  > .tabla-contenedor > table > thead > tr > th,
+.panel:not(.panel-horas):not(.panel-lotes):not(.panel-grafico-lotes):not(.panel-promedios-pps)
+  > .tabla-contenedor > table > tbody > tr > td{
+  text-align:center;
+}
+
+.panel:not(.panel-horas):not(.panel-lotes):not(.panel-grafico-lotes):not(.panel-promedios-pps)
+  > .tabla-contenedor > table > tbody > tr > td.empresa,
+.panel:not(.panel-horas):not(.panel-lotes):not(.panel-grafico-lotes):not(.panel-promedios-pps)
+  > .tabla-contenedor > table > tbody > tr > td.observacion{
+  text-align:center;
+}
+
 th{
   background:#dcece9;
   color:#244743;
@@ -1644,17 +1659,13 @@ function fechaUY(v){
     return txt(v);
   }
 
-  const fecha = new Intl.DateTimeFormat("es-UY",{
-    day:"numeric",
-    month:"numeric",
-    year:"2-digit"
-  }).format(d);
+  const dia = String(d.getDate()).padStart(2,"0");
+  const mes = String(d.getMonth() + 1).padStart(2,"0");
+  const anio = d.getFullYear();
+  const hora = String(d.getHours()).padStart(2,"0");
+  const minuto = String(d.getMinutes()).padStart(2,"0");
 
-  const horas24 = String(d.getHours()).padStart(2,"0");
-  const minutos = String(d.getMinutes()).padStart(2,"0");
-  const periodo = d.getHours() < 12 ? "a. m." : "p. m.";
-
-  return `${fecha} ${horas24}:${minutos} ${periodo}`;
+  return `${dia}/${mes}/${anio} ${hora}:${minuto}`;
 }
 
 function observacion(restan){
@@ -2528,8 +2539,8 @@ function renderGraficoLotes(json){
           grupo:"paralelos",
           label:"Paralelos PPS",
           data:datosGraficoFiltrados.map(item => item.paralelosPps),
-          borderColor:"rgba(123,97,255,1)",
-          backgroundColor:"rgba(123,97,255,.14)",
+          borderColor:"#6c55d9",
+          backgroundColor:"rgba(108,85,217,.14)",
           yAxisID:"y1",
           borderWidth:2,
           pointRadius:3,
@@ -2540,8 +2551,8 @@ function renderGraficoLotes(json){
         {
           label:"Oficiales PPS",
           data:datosGraficoFiltrados.map(item => item.oficialesPps),
-          borderColor:"rgba(55,156,255,1)",
-          backgroundColor:"rgba(55,156,255,.14)",
+          borderColor:"#1976d2",
+          backgroundColor:"rgba(25,118,210,.14)",
           yAxisID:"y1",
           borderWidth:2,
           pointRadius:3,
@@ -2552,8 +2563,8 @@ function renderGraficoLotes(json){
         {
           label:"Promedio Tons",
           data:datosGraficoFiltrados.map(item => item.promedioTons),
-          borderColor:"rgba(255,205,86,1)",
-          backgroundColor:"rgba(255,205,86,.14)",
+          borderColor:"#b66a00",
+          backgroundColor:"rgba(182,106,0,.14)",
           yAxisID:"y",
           borderWidth:2,
           pointRadius:3,
@@ -2564,8 +2575,8 @@ function renderGraficoLotes(json){
         {
           label:"BDMT Lote Oficial",
           data:datosGraficoFiltrados.map(item => item.bdmtOficial),
-          borderColor:"rgba(67,217,208,1)",
-          backgroundColor:"rgba(67,217,208,.16)",
+          borderColor:"#008f83",
+          backgroundColor:"rgba(0,143,131,.16)",
           yAxisID:"y",
           borderWidth:3,
           pointRadius:3,
@@ -2577,8 +2588,8 @@ function renderGraficoLotes(json){
           grupo:"paralelos",
           label:"BDMT Lote Paralelo",
           data:datosGraficoFiltrados.map(item => item.bdmtParalelo),
-          borderColor:"rgba(255,173,61,1)",
-          backgroundColor:"rgba(255,173,61,.16)",
+          borderColor:"#e07a18",
+          backgroundColor:"rgba(224,122,24,.16)",
           yAxisID:"y",
           borderWidth:3,
           pointRadius:3,
@@ -2620,7 +2631,13 @@ function renderGraficoLotes(json){
       plugins:{
         legend:{
           position:"top",
-          labels:{color:"#d9edf8",boxWidth:14,boxHeight:14,padding:16}
+          labels:{
+            color:"#314b47",
+            boxWidth:14,
+            boxHeight:14,
+            padding:16,
+            font:{size:11,weight:"700"}
+          }
         },
         tooltip:{
           callbacks:{
@@ -2637,17 +2654,18 @@ function renderGraficoLotes(json){
       scales:{
         x:{
           ticks:{
-            color:"#b8d7e8",
+            color:"#4f6662",
             autoSkip:false,
             maxRotation:90,
             minRotation:0,
-            font:{size:9}
+            font:{size:9,weight:"600"}
           },
-          grid:{color:"rgba(159,196,219,.10)"},
+          grid:{color:"rgba(69,99,93,.12)"},
           title:{
             display:true,
             text:"LOTE",
-            color:"#b8d7e8"
+            color:"#3f5753",
+            font:{weight:"800"}
           }
         },
         y:{
@@ -2655,7 +2673,8 @@ function renderGraficoLotes(json){
           min:14,
           max:32,
           ticks:{
-            color:"#b8d7e8",
+            color:"#4f6662",
+            font:{weight:"600"},
             stepSize:1,
             callback:function(valor){
               return Number(valor).toLocaleString("es-UY",{
@@ -2664,14 +2683,15 @@ function renderGraficoLotes(json){
               });
             }
           },
-          grid:{color:"rgba(159,196,219,.14)"},
-          title:{display:true,text:"DATOS",color:"#b8d7e8"}
+          grid:{color:"rgba(69,99,93,.16)"},
+          title:{display:true,text:"DATOS",color:"#3f5753",font:{weight:"800"}}
         },
         y1:{
           position:"right",
           beginAtZero:true,
           ticks:{
-            color:"#b8d7e8",
+            color:"#4f6662",
+            font:{weight:"600"},
             callback:function(valor){
               return Number(valor).toLocaleString("es-UY",{
                 maximumFractionDigits:2
@@ -2679,7 +2699,7 @@ function renderGraficoLotes(json){
             }
           },
           grid:{drawOnChartArea:false},
-          title:{display:true,text:"PPS",color:"#b8d7e8"}
+          title:{display:true,text:"PPS",color:"#3f5753",font:{weight:"800"}}
         }
       }
     }
