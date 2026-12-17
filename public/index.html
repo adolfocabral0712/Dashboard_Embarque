@@ -1199,6 +1199,151 @@ td.empresa{color:#174c4f}
   .tabla-horas th:not(:first-child),
   .tabla-horas td:not(:first-child){width:76px;min-width:76px;max-width:76px}
 }
+
+/* ============================================================
+   PALETA CORPORATIVA FAS
+   #C65312 · #E86F18 · #FFB86B · #1F1F1F · #F4F3F1 · #6B6B6B
+   ============================================================ */
+:root{
+  --bg:#f4f3f1;
+  --bg-2:#ffffff;
+  --panel:#ffffff;
+  --panel-2:#f4f3f1;
+  --panel-3:#ffb86b;
+  --border:#d9d5d0;
+  --border-soft:#e7e3df;
+  --text:#1f1f1f;
+  --muted:#6b6b6b;
+  --cyan:#e86f18;
+  --cyan-2:#c65312;
+  --blue:#6b6b6b;
+  --orange:#c65312;
+  --orange-soft:rgba(255,184,107,.24);
+  --green:#6b6b6b;
+  --green-soft:#f4f3f1;
+  --red:#c65312;
+  --shadow:0 10px 28px rgba(31,31,31,.11);
+}
+
+body{
+  color:#1f1f1f;
+  background:
+    radial-gradient(circle at 12% 12%,rgba(255,184,107,.18),transparent 30%),
+    radial-gradient(circle at 88% 8%,rgba(232,111,24,.08),transparent 28%),
+    linear-gradient(135deg,#f4f3f1,#ffffff 55%,#f4f3f1);
+}
+
+h1{color:#1f1f1f}
+.subtitulo{color:#6b6b6b}
+.estado{background:#ffffff;border-color:#d9d5d0;color:#6b6b6b}
+.estado.ok{background:#f4f3f1;border-color:#ffb86b;color:#1f1f1f}
+.estado.error{background:rgba(198,83,18,.10);border-color:#c65312;color:#c65312}
+
+.panel{background:#ffffff;border-color:#d9d5d0}
+.panel-header,
+.modal-encabezado{
+  background:linear-gradient(135deg,#1f1f1f,#3b3b3b);
+  border-bottom-color:#e86f18;
+  box-shadow:inset 0 -3px 0 #e86f18;
+}
+.panel-header h2,.modal-encabezado h3{color:#ffffff}
+.tabla-contenedor{background:#ffffff}
+
+th{background:rgba(255,184,107,.30);color:#1f1f1f;border-color:#d9d5d0}
+td{background:#ffffff;color:#1f1f1f;border-color:#e7e3df}
+tbody tr:nth-child(even) td{background:#f4f3f1}
+tbody tr:hover td{background:rgba(255,184,107,.20)}
+td.empresa{color:#c65312}
+.empresa-inicio td{border-top-color:#e86f18}
+.total-empresa td{background:rgba(255,184,107,.30) !important;color:#1f1f1f}
+.total-general td{
+  background:linear-gradient(90deg,#c65312,#e86f18) !important;
+  color:#ffffff;
+  border-color:#ffb86b;
+}
+.barra{background:#dedad6}
+.barra span{background:linear-gradient(90deg,#c65312,#e86f18)}
+.porcentaje{color:#c65312}
+.total-general .barra span{background:linear-gradient(90deg,#ffb86b,#ffffff)}
+.badge.ok{background:#f4f3f1;color:#1f1f1f;border-color:#b9b3ad}
+.badge.warn{background:rgba(255,184,107,.24);color:#9e3f0b;border-color:#ffb86b}
+.nota{background:#f4f3f1;color:#6b6b6b;border-top-color:#d9d5d0}
+
+::-webkit-scrollbar-track{background:#f4f3f1}
+::-webkit-scrollbar-thumb{background:#ffb86b;border-color:#f4f3f1}
+::-webkit-scrollbar-thumb:hover{background:#e86f18}
+
+.hora-fin-card{
+  background:linear-gradient(135deg,#ffffff,#f4f3f1);
+  border-color:#ffb86b;
+  box-shadow:0 10px 26px rgba(198,83,18,.12);
+}
+.hora-fin-label,.hora-fin-detalle{color:#6b6b6b}
+.hora-fin-valor{color:#c65312}
+.btn-primer-remito{
+  border-color:#c65312;
+  background:linear-gradient(135deg,#c65312,#e86f18);
+  color:#ffffff;
+  box-shadow:0 6px 16px rgba(198,83,18,.22);
+}
+.btn-primer-remito:hover{background:linear-gradient(135deg,#a8440e,#c65312)}
+
+.modal-fondo{background:rgba(31,31,31,.58)}
+.modal-contenido{background:#ffffff;border-color:#ffb86b}
+.dato-remito{border-bottom-color:#e7e3df}
+.dato-remito .etiqueta{color:#6b6b6b}
+.dato-remito .valor{color:#1f1f1f}
+
+.tabla-horas{border-color:#d9d5d0}
+.tabla-horas th:first-child{background:#1f1f1f;color:#ffffff}
+.tabla-horas td:first-child{background:#eeeae6;color:#1f1f1f}
+.tabla-horas th{background:rgba(255,184,107,.30);color:#1f1f1f}
+.tabla-horas th.dia-actual{background:#ffb86b;color:#1f1f1f}
+.tabla-horas td.dia-actual{background:rgba(255,184,107,.15)}
+.tabla-horas tbody tr:nth-child(even) td.dia-actual{background:rgba(255,184,107,.24)}
+.tabla-horas tr.separador-turno td{border-top-color:#e86f18}
+.tabla-horas .bajo{background:rgba(198,83,18,.16) !important;color:#9e3f0b}
+.tabla-horas .fila-resumen td{background:#e8e4e0 !important;color:#1f1f1f}
+.tabla-horas .fila-total td{background:#c65312 !important;color:#ffffff}
+
+.tabla-casambas th,
+.tabla-ubicacion-camiones th,
+.tabla-resumen-ubicaciones th,
+.tabla-lotes th,
+.tabla-promedios-pps th{background:rgba(255,184,107,.30);color:#1f1f1f}
+.tabla-casambas td:first-child,
+.tabla-ubicacion-camiones td:first-child,
+.tabla-resumen-ubicaciones td:first-child,
+.tabla-lotes td:first-child,
+.tabla-promedios-pps td:first-child{color:#c65312}
+.tabla-casambas td:nth-child(2),
+.tabla-ubicacion-camiones td:nth-child(3),
+.tabla-resumen-ubicaciones td:last-child,
+.tabla-promedios-pps td:nth-child(2),
+.enlace-ubicacion{color:#c65312}
+.estado-reporte-alerta{color:#c65312}
+.estado-reporte-normal{color:#6b6b6b}
+
+.detalle-remate{border-color:#d9d5d0;background:#e7e3df}
+.detalle-remate .etiqueta,.detalle-remate .valor{background:#f4f3f1}
+.detalle-remate .etiqueta{color:#6b6b6b}
+.detalle-remate .valor{color:#1f1f1f}
+.remate-restan{background:#ffb86b;color:#1f1f1f}
+.filtro-empresa-lotes{background:#f4f3f1;border-color:#d9d5d0}
+.filtro-empresa-lotes label,
+.filtro-tipo-grafico label,
+.filtro-cantidad-lotes label{color:#1f1f1f}
+.filtro-empresa-lotes select,
+.filtro-tipo-grafico select,
+.filtro-cantidad-lotes select{border-color:#b9b3ad;background:#ffffff;color:#1f1f1f}
+.filtro-empresa-lotes select:focus,
+.filtro-tipo-grafico select:focus,
+.filtro-cantidad-lotes select:focus{border-color:#e86f18;box-shadow:0 0 0 2px rgba(232,111,24,.16)}
+.tabla-lotes .fila-promedios th{background:#ffb86b;color:#1f1f1f;border-bottom-color:#e86f18}
+.tabla-lotes .fila-promedios th:first-child{color:#1f1f1f}
+.tabla-lotes .sin-dato{color:#6b6b6b}
+.tabla-promedios-pps td:nth-child(3){color:#e86f18}
+.tabla-promedios-pps .fila-promedio-general td{background:#c65312 !important;color:#ffffff}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
@@ -1697,12 +1842,17 @@ function obtenerUltimoValor(datos,campo){
 
 function mostrarPrimerRemito(){
   const datos = Array.isArray(jsonGlobal?.datos) ? jsonGlobal.datos : [];
+  const primerRegistroConCasamba = datos.find(
+    registro => registro && obtenerNumeroCasamba(registro) !== ""
+  );
 
   document.getElementById("primerRemitoValor").textContent =
     obtenerPrimerValor(datos,"remito");
 
   document.getElementById("primeraCasambaValor").textContent =
-    obtenerPrimerValor(datos,"Nº CASAMBA");
+    primerRegistroConCasamba
+      ? obtenerNumeroCasamba(primerRegistroConCasamba)
+      : "-";
 
   document.getElementById("primeraMatriculaValor").textContent =
     obtenerPrimerValor(datos,"matricula");
@@ -1720,6 +1870,9 @@ function cerrarPrimerRemito(){
 
 function mostrarUltimoRemito(){
   const datos = Array.isArray(jsonGlobal?.datos) ? jsonGlobal.datos : [];
+  const ultimoRegistroConCasamba = [...datos].reverse().find(
+    registro => registro && obtenerNumeroCasamba(registro) !== ""
+  );
 
   const totalTons = datos.reduce((acum,r) => acum + num(r?.neto_ton),0);
 
@@ -1755,7 +1908,9 @@ function mostrarUltimoRemito(){
     obtenerUltimoValor(datos,"remito");
 
   document.getElementById("ultimaCasambaValor").textContent =
-    obtenerUltimoValor(datos,"Nº CASAMBA");
+    ultimoRegistroConCasamba
+      ? obtenerNumeroCasamba(ultimoRegistroConCasamba)
+      : "-";
 
   document.getElementById("ultimaMatriculaValor").textContent =
     obtenerUltimoValor(datos,"matricula");
@@ -2539,8 +2694,8 @@ function renderGraficoLotes(json){
           grupo:"paralelos",
           label:"Paralelos PPS",
           data:datosGraficoFiltrados.map(item => item.paralelosPps),
-          borderColor:"#6c55d9",
-          backgroundColor:"rgba(108,85,217,.14)",
+          borderColor:"#1f1f1f",
+          backgroundColor:"rgba(31,31,31,.12)",
           yAxisID:"y1",
           borderWidth:2,
           pointRadius:3,
@@ -2551,8 +2706,8 @@ function renderGraficoLotes(json){
         {
           label:"Oficiales PPS",
           data:datosGraficoFiltrados.map(item => item.oficialesPps),
-          borderColor:"#1976d2",
-          backgroundColor:"rgba(25,118,210,.14)",
+          borderColor:"#c65312",
+          backgroundColor:"rgba(198,83,18,.14)",
           yAxisID:"y1",
           borderWidth:2,
           pointRadius:3,
@@ -2563,8 +2718,8 @@ function renderGraficoLotes(json){
         {
           label:"Promedio Tons",
           data:datosGraficoFiltrados.map(item => item.promedioTons),
-          borderColor:"#b66a00",
-          backgroundColor:"rgba(182,106,0,.14)",
+          borderColor:"#6b6b6b",
+          backgroundColor:"rgba(107,107,107,.14)",
           yAxisID:"y",
           borderWidth:2,
           pointRadius:3,
@@ -2575,8 +2730,8 @@ function renderGraficoLotes(json){
         {
           label:"BDMT Lote Oficial",
           data:datosGraficoFiltrados.map(item => item.bdmtOficial),
-          borderColor:"#008f83",
-          backgroundColor:"rgba(0,143,131,.16)",
+          borderColor:"#e86f18",
+          backgroundColor:"rgba(232,111,24,.16)",
           yAxisID:"y",
           borderWidth:3,
           pointRadius:3,
@@ -2588,8 +2743,8 @@ function renderGraficoLotes(json){
           grupo:"paralelos",
           label:"BDMT Lote Paralelo",
           data:datosGraficoFiltrados.map(item => item.bdmtParalelo),
-          borderColor:"#e07a18",
-          backgroundColor:"rgba(224,122,24,.16)",
+          borderColor:"#ffb86b",
+          backgroundColor:"rgba(255,184,107,.20)",
           yAxisID:"y",
           borderWidth:3,
           pointRadius:3,
@@ -2632,7 +2787,7 @@ function renderGraficoLotes(json){
         legend:{
           position:"top",
           labels:{
-            color:"#314b47",
+            color:"#1f1f1f",
             boxWidth:14,
             boxHeight:14,
             padding:16,
@@ -2654,17 +2809,17 @@ function renderGraficoLotes(json){
       scales:{
         x:{
           ticks:{
-            color:"#4f6662",
+            color:"#6b6b6b",
             autoSkip:false,
             maxRotation:90,
             minRotation:0,
             font:{size:9,weight:"600"}
           },
-          grid:{color:"rgba(69,99,93,.12)"},
+          grid:{color:"rgba(107,107,107,.14)"},
           title:{
             display:true,
             text:"LOTE",
-            color:"#3f5753",
+            color:"#1f1f1f",
             font:{weight:"800"}
           }
         },
@@ -2673,7 +2828,7 @@ function renderGraficoLotes(json){
           min:14,
           max:32,
           ticks:{
-            color:"#4f6662",
+            color:"#6b6b6b",
             font:{weight:"600"},
             stepSize:1,
             callback:function(valor){
@@ -2683,14 +2838,14 @@ function renderGraficoLotes(json){
               });
             }
           },
-          grid:{color:"rgba(69,99,93,.16)"},
-          title:{display:true,text:"DATOS",color:"#3f5753",font:{weight:"800"}}
+          grid:{color:"rgba(107,107,107,.16)"},
+          title:{display:true,text:"DATOS",color:"#1f1f1f",font:{weight:"800"}}
         },
         y1:{
           position:"right",
           beginAtZero:true,
           ticks:{
-            color:"#4f6662",
+            color:"#6b6b6b",
             font:{weight:"600"},
             callback:function(valor){
               return Number(valor).toLocaleString("es-UY",{
@@ -2699,7 +2854,7 @@ function renderGraficoLotes(json){
             }
           },
           grid:{drawOnChartArea:false},
-          title:{display:true,text:"PPS",color:"#3f5753",font:{weight:"800"}}
+          title:{display:true,text:"PPS",color:"#1f1f1f",font:{weight:"800"}}
         }
       }
     }
@@ -2857,6 +3012,8 @@ function renderPromediosPPS(json){
 
 function obtenerNumeroCasamba(registro){
   const valor =
+    registro?.n_casamba ??
+    registro?.N_CASAMBA ??
     registro?.["Nº CASAMBA"] ??
     registro?.["NRO CASAMBA"] ??
     registro?.["NUMERO CASAMBA"] ??
@@ -3163,10 +3320,13 @@ function renderTablaUbicacionCamiones(json){
   const filasBase = gps
     .map(registro => {
       const casamba = obtenerCampoFlexible(registro,[
+        "n_casamba",
+        "N_CASAMBA",
         "CASAMBA",
         "NRO CASAMBA",
         "Nº CASAMBA",
-        "Column1.casamba"
+        "Column1.casamba",
+        "Column1.n_casamba"
       ]);
 
       const ubicacion = obtenerCampoFlexible(registro,[
